@@ -1,3 +1,19 @@
+python --version
+
+python3 --version
+
+import sqlite3
+
+connection = sqlite3.connect("student.db")
+
+cursor = connection.cursor()
+
+connection.commit()
+
+connection.commit()
+
+connection.close()
+
 class Playlist:
   def __init__(self, name):
     self.name = name
